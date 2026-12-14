@@ -15,8 +15,6 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.routes.leads import router as leads_router
 
-import utils.transport
-import utils.session
 app = FastAPI(
     title="AI Growth Audit API",
     description="Lead intake and AI analysis platform",
